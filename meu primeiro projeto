@@ -1,0 +1,40 @@
+!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Olá, eu sou Aline Guimel 👋</h1>
+    <p>Desenvolvedora em aprendizado e apaixonada por tecnologia.</p>
+    <button id="theme-toggle">🌙 Modo Escuro</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Sobre mim</h2>
+      <p>
+        Estou explorando o mundo da programação e construindo meus primeiros projetos.
+        Este é um deles — um pequeno passo no meu portfólio!
+      </p>
+    </section>
+
+    <section>
+      <h2>Contato</h2>
+      <ul>
+        <li>Email: <a href="mailto:guimelaline20@gmail.com">aline@email.com</a></li>
+        <li>GitHub: <a href="https://https://github.com/guimelaline20-crypto" target="_blank">@seu-usuario</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito com 💜 por Aline Guimel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
